@@ -1,7 +1,9 @@
 <h1 align="center">Hi, I am Ajith👋</h1>
 
-- 🔭 I'm a Software Test Engineer
-- 👀 I’m interested in exploring new technologies.
+<p align="center">
+  <b>Software Test Engineer</b><br/>
+  Passionate about Software Quality Assurance, Manual Testing, and Automation Testing using Selenium with Java and Cypress with JavaScript.
+</p>
 
 ## Contact Information
 - **Email:** [ajithvijayakumar05@gmail.com](mailto:ajithvijayakumar05@gmail.com)
