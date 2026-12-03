@@ -1,5 +1,5 @@
 <div align="center">
-  <h2>Hi, I am Ajith 👋</h2>
+  <h1>Hi, I am Ajith👋</h1>
   <p>
     <b>Software Test Engineer</b><br/>
     Passionate about Manual Testing and Automation Testing using Selenium with Java and Cypress with JavaScript.
