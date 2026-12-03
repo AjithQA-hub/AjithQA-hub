@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I am Ajith👋</h1>
+<h2 align="center">Hi, I am Ajith👋</h2>
 <p align="center">
   <b>Software Test Engineer</b><br/>
   Passionate about Manual Testing, and Automation Testing using Selenium with Java and Cypress with JavaScript.
