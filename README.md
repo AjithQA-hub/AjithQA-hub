@@ -32,8 +32,14 @@
 
 ### 🌐 Contact Information
 
-- **Email:** [ajithvijayakumar05@gmail.com](mailto:ajithvijayakumar05@gmail.com)
-- **LinkedIn:** [linkedin.com/in/ajith-v-348074214/](https://www.linkedin.com/in/ajith-v-348074214/)
+<p align="left">
+  <a href="mailto:ajithvijayakumar05@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ajith-v-348074214/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ### 👨‍💻 Leetcode
 [![Leetcode Stats](https://leetcard.jacoblin.cool/ajithqa?ext=contest&theme=dark)](https://leetcode.com/u/ajithqa/)
