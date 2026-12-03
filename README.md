@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Software Test Engineer</b><br/>
-  Passionate about Software Quality Assurance, Manual Testing, and Automation Testing using Selenium with Java and Cypress with JavaScript.
+  Passionate about Manual Testing, and Automation Testing using Selenium with Java and Cypress with JavaScript.
 </p>
 
 ## Contact Information
