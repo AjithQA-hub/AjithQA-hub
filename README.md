@@ -6,13 +6,11 @@
 
 ### 🚀 What I am up to
 
-- 💻 Working as a Software Test Engineer, focusing on Manual Testing and Automation Testing.
-- 🧪 Experienced in functional, regression, smoke, sanity, and integration testing to ensure software quality and reliability.
-- ⚙️ Building automation frameworks using Selenium WebDriver with Java and Cypress with JavaScript.
-- 🛠️ Working with TestNG, Cucumber, Maven, Postman, Jira, Jenkins, and GitHub.
-- 🔍 Experienced in API validation, XML data verification, UI testing, defect tracking, and test case design.
-- 🌱 Currently strengthening my skills in Java, Data Structures & Algorithms (DSA), Problem Solving, and System Design.
-- 🤖 Exploring AI-powered testing tools and learning how AI can improve software testing and automation.
+- 💻 Working as a Software Test Engineer, specializing in Manual Testing, Automation Testing, and software quality assurance.
+- 🧪 Experienced in Functional, Regression, Smoke, Sanity, and Integration Testing, including API validation, XML data verification, UI testing, and test case design.
+- ⚙️ Building automation frameworks using Selenium WebDriver with Java and Cypress with JavaScript, along with TestNG, Cucumber, and Maven.
+- 🛠️ Working with Postman, Jira, Jenkins, and GitHub for API testing, defect tracking, version control, and CI/CD integration.
+- 🌱 Continuously improving my skills in Java, DSA, Problem Solving, System Design, and AI-powered Testing.
 
 ### 💻 I code in
 <p>
