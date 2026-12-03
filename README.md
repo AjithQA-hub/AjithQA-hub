@@ -25,6 +25,11 @@
   <img src="https://skillicons.dev/icons?i=java,js,mysql,html,css" />
 </p>
 
+### IDE & Tools I use
+<p>
+  <img src="https://skillicons.dev/icons?i=eclipse,vscode,git,github,jenkins,docker,maven,selenium,cypress,gherkin" />
+</p>
+
 ### 💻 Workspace Spec
 <p>
   <img src="https://img.shields.io/badge/Intel-Core_i5_10th-0071C5?style=for-the-badge&logo=intel&logoColor=white"/>
