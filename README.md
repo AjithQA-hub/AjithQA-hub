@@ -22,7 +22,7 @@
 
 ### I code in
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,mysql,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,js,html,css" />
 </p>
 
 ### IDE & Tools I use
