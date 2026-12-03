@@ -37,7 +37,7 @@ Reach me at: ajithvijayakumar05@gmail.com
 
 ## IDE and Tools I Use
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,eclipse,git,github,jenkins,selenium,cypress,postman" />
+  <img src="https://skillicons.dev/icons?i=vscode,eclipse,git,github,jenkins,docker,maven,selenium,cypress,gherkin,postman,testrail" />
 </p>
 
 ## 💻 Workspace Spec
