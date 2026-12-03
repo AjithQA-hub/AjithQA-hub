@@ -33,6 +33,9 @@
 ### 🌐 Contact Information
 
 <p>
+  <a href="mailto:ajithvijayakumar05@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
  <a href="https://www.linkedin.com/in/ajith-v-348074214/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" />
  </a>
