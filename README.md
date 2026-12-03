@@ -1,8 +1,10 @@
-<h1 align="center"><strong>Hi, I am Ajith 👋</strong></h1>
-<p align="center">
-  <b>Software Test Engineer</b><br/>
-  Passionate about Manual Testing, and Automation Testing using Selenium with Java and Cypress with JavaScript.
-</p>
+<div align="center">
+  <h2>Hi, I am Ajith 👋</h2>
+  <p>
+    <b>Software Test Engineer</b><br/>
+    Passionate about Manual Testing and Automation Testing using Selenium with Java and Cypress with JavaScript.
+  </p>
+</div>
 
 ### 🚀 What I am up to
 
