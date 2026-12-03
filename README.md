@@ -39,4 +39,4 @@
 </p>
 
 ### 👨‍💻 Leetcode
-[![Leetcode Stats](https://leetcard.jacoblin.cool/ajithqa?ext=contest&theme=dark)](https://leetcode.com/u/ajithqa/)
+[![Leetcode Stats](https://leetcard.jacoblin.cool/ajithcoder?ext=contest&theme=dark)](https://leetcode.com/u/ajithcoder/)
