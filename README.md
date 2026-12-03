@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I am Ajith👋</h1>
 <p align="center">
   <b>Software Test Engineer</b><br/>
-  Software Test Engineer | Building reliable automation frameworks | Learning Java, DSA, and exploring Software Engineering.
+  Software Test Engineer | Building reliable automation frameworks | Learning Java, DSA, and exploring Software Engineering
 </p>
 
 ### 🚀 What I am up to
