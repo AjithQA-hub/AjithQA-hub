@@ -38,5 +38,13 @@
  </a>
 </p>
 
-### 👨‍💻 Leetcode
-[![Leetcode Stats](https://leetcard.jacoblin.cool/ajithcoder?ext=contest&theme=dark)](https://leetcode.com/u/ajithcoder/)
+### 📈 GitHub and LeetCode stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hareesh-r&show_icons=true&hide=issues,contribs&theme=dark&title_color=D35400&icon_color=C0392B&text_color=ffffff&bg_color=0d1117&border_color=C0392B" />
+  <a href="https://leetcode.com/u/hareeshprogrammer"><img height="170" src="https://leetcard.jacoblin.cool/hareeshprogrammer?ext=contest&theme=dark" /></a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hareesh-r&bg_color=0d1117&color=ffffff&line=D35400&point=ffffff&area=true&hide_border=true" />
+</p>
